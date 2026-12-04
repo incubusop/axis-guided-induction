@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8e1749"><meta name="description" content="A demo-only shortlisted candidate pre-joining portal prototype.">
+  <title>Candidate Welcome | Pre-joining Demo</title><link rel="stylesheet" href="candidate-portal.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to form</a>
+  <header class="topbar"><a class="brand" href="candidate-portal.html" aria-label="Candidate portal demo home"><span class="mark">A</span><span>PRE-JOINING PORTAL<small>SHORTLISTED CANDIDATE DEMO</small></span></a><span class="demo-pill"><i></i> DEMO · NO DATA SENT</span></header>
+  <main id="main">
+    <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+      <div class="welcome-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="welcome-stamp">NEXT<br>CHAPTER</div><div class="welcome-lines"></div></div>
+      <div class="welcome-copy"><p class="eyebrow">YOUR JOURNEY CONTINUES</p><h1 id="welcome-title">Congratulations<br>on being <em>shortlisted.</em></h1><p class="welcome-lead">We’re glad you’re here. This guided demo walks through the information a candidate may be asked to provide before joining.</p><div class="welcome-note"><span>✦</span><p><strong>Take your time.</strong> Your progress stays in this browser tab only and disappears when you close or refresh it.</p></div><button class="primary" id="begin">Begin candidate details <span>→</span></button><p class="fineprint">Independent prototype for demonstration. Not an official Axis Bank service.</p></div>
+    </section>
+    <section class="portal" id="portal" hidden>
+      <div class="portal-head"><div><p class="eyebrow">CANDIDATE DETAILS</p><h1>Let’s get to know you.</h1></div><button type="button" class="text-button" id="restart">Start over</button></div>
+      <aside class="privacy"><span class="privacy-icon">◇</span><div><strong>Demo only — please use fictional information.</strong><p>Nothing is uploaded, transmitted, or saved to disk. Avoid entering real PAN, identity, payslip, or credit information. Selected files remain in this tab and are never read or uploaded.</p></div></aside>
+      <div class="stepper" aria-label="Form progress" id="stepper"></div>
+      <div class="step-meta"><span id="stepCount">STEP 1 OF 5</span><span id="saveState">Draft is held in this tab</span></div><div class="progress-track"><span id="progress"></span></div>
+      <form id="candidateForm" autocomplete="off" novalidate><div id="stepContent" class="form-card"></div><div class="form-actions"><button type="button" class="secondary" id="back">← Back</button><button type="button" class="text-button save-draft" id="saveDraft">Save draft</button><span class="save-hint"><i></i> Draft held in this tab only</span><button type="button" class="primary" id="next">Continue <span>→</span></button></div></form>
+      <p class="footer-note">Independent prototype · No affiliation with Axis Bank · No information leaves your browser</p>
+    </section>
+    <section id="success" class="success" hidden><div class="success-icon">✓</div><p class="eyebrow">DEMO COMPLETE</p><h1>Thank you for taking a look.</h1><p>Your demo information was not submitted or stored. Close this tab to clear it.</p><button class="secondary" id="again">Return to welcome</button></section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="candidate-portal.js"></script>
+</body>
+</html>
